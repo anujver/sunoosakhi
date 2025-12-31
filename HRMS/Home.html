@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sunoo Sakhi</title>
+
+  <!-- Bootstrap CSS -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+
+  <!--Fonts-->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Syne:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<!--External css-->
+
+<link rel="stylesheet" href="Global.css">
+
+  </style>
+</head>
+<body>
+    <div class="hero-wrapper">
+ <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <div class="row align-items-center">
+                <div class="col-6">
+                    <div class="logo">
+                        <img src="./Assets/Sunoo सखी Logo.png" alt="Sunoo Sakhi Logo" class="logo-image" />
+                    </div>
+                </div>
+                <div class="col-6 text-end">
+                    <button class="download-btn-header" id="headerDownloadBtn">
+                        Download Now 
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" style="margin-left: 8px;">
+                            <path d="M4 6L8 10L12 6" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <div class="row align-items-center">
+                <div class="col-lg-6" id="contentLeft">
+                    <h1 class="main-title">Sunoo Sakhi</h1>
+                    <p class="description">
+                        Sunoo Sakhi is a women-friendly app for Indian homemakers, helping answer the daily question — <span class="hindi-text">"आज रात के खाने में क्या पकाएँ?"</span>. Beyond food, it's a safe and inclusive space for sharing ideas, experiences, and gratitude, fostering connectivity and creativity. With no language barriers, every woman feels heard, understood, and empowered.
+                    </p>
+                </div>
+                <div class="col-lg-6" id="contentRight">
+                    <div class="illustration-container">
+                        <img src="./Assets/BannerImage.png" alt="Woman cooking illustration" class="img-fluid" style="max-width: 80%; height: auto;" />
+                    </div>
+                </div>
+            </div>
+        </div>
+
+       
+            <!-- Download Section Below Content -->
+            <div class="download-section-main">
+                <div class="row align-items-center">
+                    <div class="col-lg-5 mb-1 mb-lg-0">
+                        <p class="download-text-main">Download now on Play Store and App Store</p>
+                    </div>
+                    <div class="col-lg-7">
+                        <div class="d-flex flex-wrap gap-3 justify-content-lg-end">
+                            <button class="store-btn-main" id="playStoreBtnMain">
+                                <span class="download-text-btn">Download Now</span>
+                                <img src="./Assets/Playstoreicon.png" alt="Play Store" class="store-icon-img" />
+                            </button>
+                            <button class="store-btn-main" id="appStoreBtnMain">
+                                <span class="download-text-btn">Download Now</span>
+                                <img src="./Assets/AppstoreIcon.png" alt="App Store" class="store-icon-img" />
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+
+  <!--About Section-->
+  <section class="sakhi-promo-section">
+    <div class="sakhi-container">
+        
+        <header class="sakhi-header">
+            <h1>More Than Food</h1>
+            <h1 class="sakhi-subtitle">A Space for Every Sakhi</h1>
+        </header>
+
+        <div class="sakhi-main-content">
+            <div class="sakhi-badge-column left-side">
+                <div class="sakhi-badge yellow">Available</div>
+                <div class="sakhi-badge orange">For</div>
+                <div class="sakhi-badge green">Android</div>
+            </div>
+
+            <div class="sakhi-phone-stack">
+                <img src="./Assets/PhoneOne.png" alt="App Screen Left" class="phone-img side-img left">      
+                <img src="./Assets/PhoneTwo.png" alt="App Screen Center" class="phone-img center-img">
+                <img src="./Assets/PhoneThree.png" alt="App Screen Right" class="phone-img side-img right">
+            </div>
+
+            <div class="sakhi-badge-column right-side">
+                <div class="sakhi-badge yellow">Available</div>
+                <div class="sakhi-badge orange">For</div>
+                <div class="sakhi-badge green">iOS</div>
+            </div>
+        </div>
+
+        <div class="sakhi-description-card">
+            <p>"Sunoo Sakhi is a women-friendly app for Indian homemakers, starting with the everyday question <strong>“आज रात के खाने में क्या पकाएँ?”</strong> It’s more than food—a safe and inclusive space to connect, share ideas, creativity, and gratitude, with no language barriers."</p>
+        </div>
+        
+    </div>
+</section>
+
+<!-- Key Features Section -->
+<section class="key-features-section">
+    <div class="container">
+        <!-- Section Title -->
+        <div class="section-title">
+            <h2 class="features-title">Key Features</h2>
+        </div>
+
+<!-- Carousel Container -->
+<div class="carousel-container">
+  <div class="carousel-track" id="carouselTrack">
+
+    <div class="feature-card card-blue">
+      <div class="card-icon">
+        <img src="./Assets/AajKiRasoi.svg" alt="Daily Wisdom" />
+      </div>
+      <h3 class="card-title">Aaj ki Rasoi</h3>
+      <p class="card-description">
+        What’s cooking today? Fresh flavors, homestyle love and a plate full of smiles!
+      </p>
+    </div>
+
+    <div class="feature-card card-green">
+      <div class="card-icon">
+        <img src="./Assets/AajKaGyaan.svg" alt="Aaj ka Gyaan" />
+      </div>
+      <h3 class="card-title">Aaj ka Gyaan</h3>
+      <p class="card-description">
+        One simple thought a day — learn something new, laugh a little, think a little!
+      </p>
+    </div>
+
+    <div class="feature-card card-purple">
+      <div class="card-icon">
+        <img src="./Assets/ShareYourGratitude.svg" alt="Share Your Gratitude" />
+      </div>
+      <h3 class="card-title">Share Your Gratitude</h3>
+      <p class="card-description">
+        Say thanks, celebrate small moments, and watch the good vibes come back to you.
+      </p>
+    </div>
+
+    <div class="feature-card card-peach">
+      <div class="card-icon">
+        <img src="./Assets/SOScalling.svg" alt="SOS Calling" />
+      </div>
+      <h3 class="card-title">SOS Calling</h3>
+      <p class="card-description">
+        In an emergency, one quick tap connects you to instant help — stay safe, stay calm.
+      </p>
+    </div>
+
+    <div class="feature-card card-pink">
+      <div class="card-icon">
+        <img src="./Assets/PollQuestions.svg" alt="Poll Questions" />
+      </div>
+      <h3 class="card-title">Poll Questions</h3>
+      <p class="card-description">
+        Tap, vote, and see what everyone thinks — be part of the fun every day!
+      </p>
+    </div>
+
+    <div class="feature-card card-yellow">
+      <div class="card-icon">
+        <img src="./Assets/TithiUtsav.svg" alt="Tithi Utsav" />
+      </div>
+      <h3 class="card-title">Tithi Utsav</h3>
+      <p class="card-description">
+        All festivals in one place — stay connected to traditions and never miss a special day!
+      </p>
+    </div>
+
+  </div>
+</div>
+
+
+        <!-- Bottom Description and Stats -->
+        <div class="bottom-content">
+            <div class="row align-items-center">
+                <div class="col-lg-7">
+                    <p class="description-text">People across India are choosing Sunoo Sakhi for its easy design, <br>  helpful features, and the warm feeling of being part of something meaningful.</p>
+                </div>
+                <div class="col-lg-4">
+                    <div class="stats-badge">
+                        <div class="stats-content">
+                            <h3 class="stats-number" style="display:inline-block; min-width: 6ch;">0</h3>
+                             <div class="members-info">
+                                <div class="member-avatars">
+                                    <img src="./Assets/Chinki.png" alt="Member" class="avatar">
+                                    <img src="./Assets/minki.png" alt="Member" class="avatar">
+                                    <img src="./Assets/pinki.png" alt="Member" class="avatar">
+                                </div>
+                                <div class="members-text">
+                                    <p class="joined-text">Members Joined</p>
+                                    <p class="sakhi-text">Sunoo Sakhi</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!--Contact Section-->
+
+<div class="contact-wrapper">
+
+  <section class="contact-section">
+
+    <!-- LEFT IMAGE BOX -->
+    <div class="contact-illustration">
+      <img src="./Assets/ContactSectionImage.png" alt="Contact Illustration" />
+      <p class="illus-caption">
+        Have something to share? Tell us! Our team is here to help, solve issues,
+        and keep improving your experience.
+      </p>
+    </div>
+
+    <!-- RIGHT CONTACT CARD -->
+    <div class="contact-card">
+      <h2>Contact Us</h2>
+      <p class="subtitle">
+        We'd love to hear from you — share your questions, ideas, or feedback anytime.
+      </p>
+
+      <form id="contactForm">
+        <div class="form-group">
+          <input type="text" id="name" placeholder="Your Name" />
+        </div>
+
+        <div class="form-group">
+          <input type="email" id="email" placeholder="Email Id" />
+        </div>
+
+        <div class="form-group">
+          <textarea id="message" rows="4" placeholder="Write your message..."></textarea>
+        </div>
+
+        <button type="submit" class="send-btn">
+          Send ▶
+        </button>
+      </form>
+    </div>
+    
+
+  </section>
+
+  <!--DownloadSection-->
+
+  <section class="app-section">
+    <div class="app-text">
+        <h1>Download the Sunoo Sakhi App Today</h1>
+        <p>Stay inspired every day with recipes, gratitude, traditions, tips, and a warm, supportive community in one place.</p>
+        <div class="download-buttons">
+    <a href="#" class="download-btn android">
+        Download Now
+        <img src="./Assets/Android_robot.png" alt="Android Icon" class="btn-icon">
+    </a>
+    <a href="#" class="download-btn ios">
+        Download Now
+        <img src="./Assets/IOSlogo.png" alt="iOS Icon" class="btn-icon">
+    </a>
+</div>
+    </div>
+
+    <div class="app-phone">
+        <img src="./Assets/MobileApp.png" alt="Phone Preview">
+    </div>
+</section>
+
+<!-- Footer Section -->
+<footer class="app-footer">
+    <div class="footer-top">
+        <div class="footer-left">
+            <img src="./Assets/FooterLogo.png" alt="Sunoo Sakhi Logo" class="footer-logo">
+            <p class="footer-tagline">Where everyday meals turn <br> into shared moments</p>
+        </div>
+        <div class="footer-right">
+            <p>If you have any queries, please feel free to reach us at the email address below</p>
+            <div class="contact-info">
+                <a href="mailto:info@sunoosakhi.com"><img src="./Assets/mailIcon.png" alt="Email Icon"> info@sunoosakhi.com</a>
+                <a href="tel:+919925292157"><img src="./Assets/PhoneIcon.png" alt="Phone Icon"> +91 9925292157</a>
+            </div>
+            <div class="tech-logo">
+                <img src="./Assets/TD Tech Logo 1.png" alt="TD Tech Solutions">
+            </div>
+            <span>Managed By TD Tech Solutions</span>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>© 2026 Sunoo Sakhi. All rights reserved.</p>
+    </div>
+</footer>
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="Global.js"></script>
+</body>
+</html>
+
+
